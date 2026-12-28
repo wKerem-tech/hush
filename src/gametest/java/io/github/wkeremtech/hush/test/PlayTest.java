@@ -25,7 +25,7 @@ public final class PlayTest implements FabricClientGameTest {
             context.waitForScreen(SoundScreen.class);
             context.waitTicks(3);
             context.takeScreenshot("heard");
-            context.getInput().typeChars("creeper");
+            context.getInput().typeChars("creeper primed");
             context.waitTicks(3);
             click(context);
             context.takeScreenshot("search");
@@ -34,11 +34,10 @@ public final class PlayTest implements FabricClientGameTest {
             click(context);
             String id = context.computeOnClient(mc -> Hush.levels().all().keySet().iterator().next());
             check(context.computeOnClient(mc -> Hush.levels().get(id)) == 0, "three clicks turn it off");
-            check(id.contains("creeper"), "the searched sound was changed");
+            check(id.equals("minecraft:entity.creeper.primed"), "the searched sound was changed");
             context.setScreen(() -> null);
-            check(context.computeOnClient(mc -> Hush.factor(SimpleSoundInstance.forUI(SoundEvents.CREEPER_PRIMED, 1))
-                    + Hush.factor(SimpleSoundInstance.forUI(SoundEvents.CREEPER_HURT, 1))
-                    + Hush.factor(SimpleSoundInstance.forUI(SoundEvents.CREEPER_DEATH, 1))) == 2, "exactly that sound is silent");
+            check(context.computeOnClient(mc -> Hush.factor(SimpleSoundInstance.forUI(SoundEvents.CREEPER_PRIMED, 1))) == 0, "that sound is silent");
+            check(context.computeOnClient(mc -> Hush.factor(SimpleSoundInstance.forUI(SoundEvents.CREEPER_HURT, 1))) == 1, "other sounds are not");
         }
     }
 

@@ -4,6 +4,8 @@
 
 Turn down one annoying sound without touching the rest.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Press H right after a sound annoyed you: the sounds you just heard are on top of the list.
