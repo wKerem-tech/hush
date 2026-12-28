@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "hush",
+  "version": "${version}",
+  "name": "Hush",
+  "description": "Turn down one annoying sound without touching the rest.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/hush",
+    "sources": "https://github.com/wKerem-tech/hush",
+    "issues": "https://github.com/wKerem-tech/hush/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/hush/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.hush.Hush"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "hush.mixins.json"
+  ]
+}

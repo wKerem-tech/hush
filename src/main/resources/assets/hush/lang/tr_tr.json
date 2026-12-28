@@ -1,0 +1,12 @@
+{
+  "key.category.hush.main": "Sus",
+  "key.hush.open": "Ses listesini aç",
+  "hush.title": "Sesler",
+  "hush.search": "Tüm seslerde ara...",
+  "hush.empty": "Henüz ses duyulmadı. Aramak için yaz.",
+  "hush.normal": "normal",
+  "hush.off": "kapalı",
+  "hush.now": "az önce",
+  "hush.ago": "%s sn önce",
+  "hush.reset": "Hepsini sıfırla"
+}

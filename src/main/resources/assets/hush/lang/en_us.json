@@ -1,0 +1,12 @@
+{
+  "key.category.hush.main": "Hush",
+  "key.hush.open": "Open sound list",
+  "hush.title": "Sounds",
+  "hush.search": "Search all sounds...",
+  "hush.empty": "Nothing heard yet. Type to search all sounds.",
+  "hush.normal": "normal",
+  "hush.off": "off",
+  "hush.now": "just now",
+  "hush.ago": "%s s ago",
+  "hush.reset": "Reset all"
+}

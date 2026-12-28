@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hush-test",
+  "version": "1.0.0",
+  "name": "Hush play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.hush.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "hush": "*"
+  }
+}
